@@ -48,5 +48,9 @@
     "ts-node": "~7.0.0",
     "tslint": "~5.11.0",
     "typescript": "~3.5.3"
+  },
+  "overrides": {
+    "node-forge": "^1.4.4",
+    "websocket-driver": "^0.8.3"
   }
 }
